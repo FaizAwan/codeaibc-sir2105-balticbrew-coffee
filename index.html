@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BalticBrew Coffee — Specialty Roastery, Tallinn</title>
+<meta name="description" content="Small-batch specialty coffee roasted in Tallinn. Build your subscription: roast, grind, bag size and rhythm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="nav">
+  <a class="brand" href="#top">BALTIC<em>brew</em></a>
+  <nav id="nav-links">
+    <a href="#builder">Subscription</a><a href="#coffees">Coffees</a>
+    <a href="#story">Roastery</a><a href="#tasting">Tasting</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="cart-btn" aria-label="Open cart">Cart <span id="cart-badge">0</span></button>
+    <button id="burger" aria-label="Menu">&#9776;</button>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <section class="hero">
+    <img class="hero-img" id="hero-img" src="assets/hero.webp" alt="Freshly roasted coffee beans tumbling from the roasting drum">
+    <div class="hero-shade" id="hero-shade"></div>
+    <div class="hero-text" id="hero-text">
+      <p class="eyebrow">Tallinn &middot; Specialty Roastery &middot; Est. 2019</p>
+      <h1>ROASTED SLOW.<br>BREWED <em>bright.</em></h1>
+      <p class="hero-sub">Small batches, roasted every Tuesday in Kalamaja — and shipped while the crema still remembers the drum.</p>
+      <div class="hero-btns">
+        <a href="#builder" class="btn accent">Build your subscription</a>
+        <a href="#coffees" class="btn ghost">Shop the coffees</a>
+      </div>
+    </div>
+    <div class="hero-meta" id="hero-meta"><span>Roast day: Tuesday</span><span>Ships in 48h</span><span>Demo prices in EUR</span></div>
+  </section>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>Single origin</span><i>&#9670;</i><span>Roasted in Tallinn</span><i>&#9670;</i><span>Pause anytime</span><i>&#9670;</i><span>Fresh within 48 hours</span><i>&#9670;</i>
+  <span>Single origin</span><i>&#9670;</i><span>Roasted in Tallinn</span><i>&#9670;</i><span>Pause anytime</span><i>&#9670;</i><span>Fresh within 48 hours</span><i>&#9670;</i>
+</div></div>
+
+<section class="builder" id="builder">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Coffee Subscription Builder</p>
+    <h2>YOUR COFFEE, <em>your rhythm.</em></h2>
+    <p>Four choices. One bag that always arrives fresh. <span class="demo-label">Demo prices (EUR)</span></p>
+  </div>
+  <div class="builder-grid">
+    <div class="builder-left">
+      <div class="opt-group reveal">
+        <h3><span>01</span> Roast level</h3>
+        <div class="opts" id="opt-roast">
+          <button class="opt" data-group="roast" data-value="Light" data-note="Bright and floral — citrus, stone fruit, a clean finish. Best for filter and pour-over."><strong>Light</strong><small>Bright &amp; floral</small></button>
+          <button class="opt active" data-group="roast" data-value="Medium" data-note="Balanced and sweet — caramel, red apple, soft cocoa. The house favourite for every brew method."><strong>Medium</strong><small>Balanced &amp; sweet</small></button>
+          <button class="opt" data-group="roast" data-value="Dark" data-note="Deep and bold — dark chocolate, toasted nuts, low acidity. Built for espresso and milk drinks."><strong>Dark</strong><small>Deep &amp; bold</small></button>
+        </div>
+        <p class="helper" id="roast-helper"></p>
+      </div>
+      <div class="opt-group reveal">
+        <h3><span>02</span> Grind</h3>
+        <div class="opts four" id="opt-grind">
+          <button class="opt active" data-group="grind" data-value="Whole bean" data-note="Whole bean keeps the aromatics locked in longest — grind just before brewing."><strong>Whole bean</strong><small>Freshest cup</small></button>
+          <button class="opt" data-group="grind" data-value="Filter grind" data-note="Medium grind, dialled for V60, Chemex and drip machines."><strong>Filter</strong><small>V60 / Chemex</small></button>
+          <button class="opt" data-group="grind" data-value="Espresso grind" data-note="Fine grind for portafilter machines — expect a 25–30 second extraction."><strong>Espresso</strong><small>Fine &amp; even</small></button>
+          <button class="opt" data-group="grind" data-value="French press grind" data-note="Coarse grind for French press and cold brew — sweet, heavy body."><strong>French press</strong><small>Coarse</small></button>
+        </div>
+        <p class="helper" id="grind-helper"></p>
+      </div>
+      <div class="opt-group reveal">
+        <h3><span>03</span> Bag size</h3>
+        <div class="opts" id="opt-size">
+          <button class="opt active" data-group="size" data-value="250g" data-price="16" data-cups="About 15 cups — a gentle start for one drinker."><strong>250g</strong><small>&euro;16 / bag</small></button>
+          <button class="opt" data-group="size" data-value="500g" data-price="29" data-cups="About 30 cups — the sweet spot for two, and better value per cup."><strong>500g</strong><small>&euro;29 / bag</small></button>
+          <button class="opt" data-group="size" data-value="1kg" data-price="52" data-cups="About 60 cups — for households and small offices that never run dry."><strong>1kg</strong><small>&euro;52 / bag</small></button>
+        </div>
+        <p class="helper" id="size-helper"></p>
+      </div>
+      <div class="opt-group reveal">
+        <h3><span>04</span> Delivery rhythm</h3>
+        <div class="opts" id="opt-freq">
+          <button class="opt" data-group="freq" data-value="Every week" data-discount="15" data-permonth="4.33" data-note="Weekly delivery, 15% off — for serious drinkers who finish a bag fast."><strong>Every week</strong><small>Save 15%</small></button>
+          <button class="opt active" data-group="freq" data-value="Every 2 weeks" data-discount="10" data-permonth="2.17" data-note="Every two weeks, 10% off — our most popular rhythm. Fresh, never stale."><strong>Every 2 weeks</strong><small>Save 10%</small></button>
+          <button class="opt" data-group="freq" data-value="Every month" data-discount="5" data-permonth="1" data-note="Monthly delivery, 5% off — a slow ritual. Pause or skip anytime."><strong>Every month</strong><small>Save 5%</small></button>
+        </div>
+        <p class="helper" id="freq-helper"></p>
+      </div>
+    </div>
+    <aside class="summary reveal">
+      <img src="assets/bag.webp" alt="BalticBrew coffee bag with roasted beans" loading="lazy">
+      <div class="summary-body">
+        <p class="eyebrow">Your subscription</p>
+        <h3 id="summary-title">Medium roast &middot; 250g</h3>
+        <p id="summary-line">Whole bean &middot; Every 2 weeks</p>
+        <div class="roast-meter" aria-hidden="true"><span id="roast-bar"></span></div>
+        <div class="sum-row"><span>Bag price</span><span id="sum-base">&euro;16.00</span></div>
+        <div class="sum-row"><span id="sum-discount-label">Subscription saving (10%)</span><span id="sum-discount">-&euro;1.60</span></div>
+        <div class="sum-row total"><span>Per delivery</span><strong id="builder-total">&euro;14.40</strong></div>
+        <p class="helper" id="month-helper"></p>
+        <button id="add-sub" class="btn accent full">Add subscription to cart</button>
+        <p class="demo-note">Demo prices in EUR. Pause, skip or cancel anytime — confirm on WhatsApp before paying.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="rail-sec" id="coffees">
+  <div class="sec-head row reveal">
+    <div>
+      <p class="eyebrow">The Coffee Shelf</p>
+      <h2>THIS SEASON AT <em>BalticBrew</em></h2>
+    </div>
+    <div class="rail-btns">
+      <button id="rail-prev" aria-label="Previous coffees">&larr;</button>
+      <button id="rail-next" aria-label="Next coffees">&rarr;</button>
+    </div>
+  </div>
+  <div class="filters" id="filters">
+    <button class="filter active" data-filter="all">All coffees</button>
+    <button class="filter" data-filter="espresso">Espresso</button>
+    <button class="filter" data-filter="filter">Filter</button>
+    <button class="filter" data-filter="slow">Slow &amp; cold</button>
+  </div>
+  <div class="rail" id="rail"></div>
+  <p class="rail-hint">Drag or use the arrows &middot; Demo prices in EUR</p>
+</section>
+
+<section class="story" id="story">
+  <div class="story-img reveal"><img src="assets/cupping.webp" alt="Cupping spoons breaking the crust during a coffee tasting" loading="lazy"></div>
+  <div class="story-text reveal">
+    <p class="eyebrow">The Roastery</p>
+    <h2>SMALL DRUM.<br><em>Long northern mornings.</em></h2>
+    <p>BalticBrew started in a Kalamaja workshop with one second-hand drum roaster and a stubborn idea: coffee for dark winters should taste like light. We buy small lots, cup every batch twice, and roast only what we can ship within two days.</p>
+    <p>No warehouse coffee. No mystery blends. Every bag carries its roast date and the farm it came from.</p>
+    <div class="stats">
+      <div><strong>12kg</strong><span>per roast batch</span></div>
+      <div><strong>48h</strong><span>roast to doorstep</span></div>
+      <div><strong>7</strong><span>origin partners</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <figure class="reveal"><img src="assets/cafe.webp" alt="BalticBrew cafe interior with wooden counter" loading="lazy"><figcaption>The Kalamaja cafe</figcaption></figure>
+  <figure class="reveal"><img src="assets/grinder.webp" alt="Barista grinding fresh beans at the espresso bar" loading="lazy"><figcaption>Ground to order</figcaption></figure>
+  <figure class="reveal"><img src="assets/hands.webp" alt="Hands holding freshly roasted coffee beans over the cooling tray" loading="lazy"><figcaption>Fresh off the drum</figcaption></figure>
+</section>
+
+<section class="tasting" id="tasting">
+  <div class="tasting-card reveal">
+    <p class="eyebrow">Saturday Cupping</p>
+    <h2>TASTE WITH <em>the roaster</em></h2>
+    <p id="tasting-summary">Every Saturday, 11:00. Six coffees, one long table.</p>
+    <form id="tasting-form">
+      <label>Name<input required id="t-name" placeholder="Your name"></label>
+      <div class="form-row">
+        <label>Date<input required type="date" id="t-date"></label>
+        <label>Seats<select id="t-seats"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+      </div>
+      <button class="btn accent full" type="submit">Book seats on WhatsApp</button>
+      <p class="demo-note">This opens WhatsApp with your details filled in — nothing is booked until the roastery confirms. Demo prices in EUR.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-brand">BALTIC<em>brew</em></div>
+  <p>Kalamaja, Tallinn &middot; Roastery &amp; cafe &middot; Tue–Sat 9:00–18:00</p>
+  <p><a href="https://wa.me/923012481127">WhatsApp 0301-2481127</a> &middot; <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></p>
+  <p class="demo-note">Demo website — prices shown in EUR are demo prices.</p>
+</footer>
+
+<div id="drawer-shade"></div>
+<aside id="drawer" aria-label="Shopping cart">
+  <div class="drawer-head"><h3>Your <em>cart</em></h3><button id="drawer-close" aria-label="Close cart">&#10005;</button></div>
+  <ul id="drawer-list"></ul>
+  <p id="drawer-empty">Your cart is empty. Build a subscription or pick a coffee from the shelf.</p>
+  <div class="drawer-foot">
+    <div class="sum-row total"><span>Total</span><strong id="drawer-total">&euro;0.00</strong></div>
+    <button id="drawer-order" class="btn accent full" disabled>Order on WhatsApp</button>
+    <p class="demo-note">Demo prices in EUR. The roastery confirms availability and delivery before payment.</p>
+  </div>
+</aside>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
